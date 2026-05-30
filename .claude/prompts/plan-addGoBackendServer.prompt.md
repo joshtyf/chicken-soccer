@@ -66,8 +66,8 @@ chicken-soccer/
 │           └── protocol.go       # Message types (client→server, server→client)
 │
 ├── Makefile                      # Root: `make dev` runs both server and web
-├── .github/
-│   ├── copilot-instructions.md   # Updated with new architecture
+├── .claude/
+│   ├── instructions.md           # Updated with new architecture
 │   └── skills/                   # Already created
 │       ├── golang-patterns/
 │       ├── golang-testing/
@@ -123,7 +123,7 @@ chicken-soccer/
 6. Add `gorilla/websocket` dependency
 7. Create `server/Makefile` with `run`, `build`, `test` targets
 8. Create root `Makefile` with `make dev` target that runs both server and web concurrently
-9. Update `.github/copilot-instructions.md` with new monorepo structure and server architecture
+9. Update `.claude/instructions.md` with new monorepo structure and server architecture
 10. Update root `README.md`
 11. Update root `.gitignore` for Go binaries (`server/bin/`, `*.exe`)
 
@@ -186,8 +186,8 @@ chicken-soccer/
 ### Phase 6: Cleanup & Documentation (*depends on Phase 5*)
 44. Delete `web/src/data/rewardLogic.js` (replaced by server)
 45. Remove `generateRandomOpponent()` and `generateRandomOpponents()` from `web/src/data/chickenModel.js` (opponent generation now server-side). Keep `createChicken()`, `normalizeChickenRecord()`, `generateStarterChicken()`, `resolveGameStats()`
-46. Update `.github/copilot-instructions.md` architecture section with final structure
-47. Update `.github/skills/go-backend/SKILL.md` to align with implemented architecture (remove shop API, store package, SQLite references; add reward, feed inventory tracking)
+46. Update `.claude/instructions.md` architecture section with final structure
+47. Update `.claude/skills/go-backend/SKILL.md` to align with implemented architecture (remove shop API, store package, SQLite references; add reward, feed inventory tracking)
 48. Update root `README.md` with monorepo dev instructions
 49. Add `server/README.md` with Go-specific instructions
 
