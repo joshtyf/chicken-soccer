@@ -66,6 +66,6 @@ cd web && npm run build
 ```
 
 ## Skills
-- See .github/skills/go-backend for backend package conventions.
-- See .github/skills/golang-patterns for idiomatic Go guidance.
-- See .github/skills/frontend-patterns for React and hook composition patterns.
+- See .claude/skills/go-backend for backend package conventions.
+- See .claude/skills/golang-patterns for idiomatic Go guidance.
+- See .claude/skills/frontend-patterns for React and hook composition patterns.
