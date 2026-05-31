@@ -35,7 +35,8 @@ The backend owns player state, economy, shop state, and full match simulation. T
 │       ├── engine/
 │       └── data/
 ├── Makefile
-└── .github/
+├── CLAUDE.md
+└── .claude/
 ```
 
 ## Backend APIs
